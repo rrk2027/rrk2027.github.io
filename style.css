@@ -20,21 +20,21 @@ body {
     /* background-color: #E7ECEF; */
     /* background-color: #F6F0ED; */
     /* background-color: #F6F7EB; */
-    background-color: #E7ECEF;
+    background-color: #FFFFFF;
 }
 
 p {
-    font-family: BlinkMacSystemFont, -apple-system, 'Source Sans Pro', sans-serif;
-    font-weight: 250;
+    font-family: BlinkMacSystemFont, -apple-system, 'Source Sans 3', sans-serif;
+    font-weight: 275;
     color: #272932;
-    font-size: 17.5px;
+    font-size: 19.5px;
 }
 
 h2 {
-    font-family: BlinkMacSystemFont, -apple-system, 'Source Sans Pro', sans-serif;
-    font-weight: 300;
+    font-family: BlinkMacSystemFont, -apple-system, 'Source Sans 3', sans-serif;
+    font-weight: 375;
     color: #272932;
-    font-size: 37px;
+    font-size: 39px;
 }
 
 p>a {
@@ -107,7 +107,6 @@ p>a:hover {
 
 @media (max-width: 700px) {
     #inner-content { width: calc(100vw - 3rem); }
-    h2 { font-size: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
     .waving-hand { animation: none; }
